@@ -1,8 +1,6 @@
-/* COLE AQUI os dados do seu projeto do Firebase (o passo a passo está no LEIA-ME).
-   Enquanto estiver vazio, o site funciona normalmente e salva o progresso só neste aparelho.
-   Estes dados podem ficar públicos: quem protege o progresso são as regras do arquivo firestore.rules. */
+// Your web app's Firebase configuration
 window.FIREBASE_CONFIG = {
-  apiKey: "",
+  apiKey: "AIzaSyBADfeaVDGK_vnfOSg6FH6Dr9MBsxPUvqw",
   authDomain: "carteira-logo-ali.firebaseapp.com",
   projectId: "carteira-logo-ali",
   storageBucket: "carteira-logo-ali.firebasestorage.app",
