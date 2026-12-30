@@ -3,9 +3,9 @@
    Estes dados podem ficar públicos: quem protege o progresso são as regras do arquivo firestore.rules. */
 window.FIREBASE_CONFIG = {
   apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  authDomain: "carteira-logo-ali.firebaseapp.com",
+  projectId: "carteira-logo-ali",
+  storageBucket: "carteira-logo-ali.firebasestorage.app",
+  messagingSenderId: "105505433639",
+  appId: "1:105505433639:web:3f15cd30df216478ec0602"
 };
