@@ -1,0 +1,89 @@
+CARTEIRA LOGO ALI
+Site de estudo para a 1ª fase da OAB. Não custa nada para manter.
+
+
+PARTE 1: COLOCAR O SITE NO AR (GitHub Pages, uns 10 minutos)
+
+1. Descompacte o ZIP. Vai aparecer a pasta CARTEIRA-LOGO-ALI.
+
+2. Crie uma conta em https://github.com (é grátis). O nome de usuário
+   aparece no endereço do site, então escolha com calma.
+
+3. Crie o repositório: clique no "+" no canto de cima, depois "New repository".
+   Em "Repository name" escreva: carteira-logo-ali
+   Deixe marcado "Public" e clique em "Create repository".
+
+4. Envie os arquivos: clique em "uploading an existing file".
+   Abra a pasta CARTEIRA-LOGO-ALI no computador, selecione TUDO o que está
+   DENTRO dela (não a pasta) e arraste para a página.
+   Espere carregar e clique em "Commit changes".
+
+5. Ligue o site: "Settings", depois "Pages" no menu da esquerda.
+   Em "Source" deixe "Deploy from a branch". Em "Branch" escolha "main" e
+   "/ (root)". Clique em "Save".
+   Em 1 a 3 minutos o endereço aparece no alto da página:
+   https://SEU-USUARIO.github.io/carteira-logo-ali/
+
+Pronto, o site já funciona. Por enquanto o progresso fica só no aparelho em que
+a pessoa estuda. Para usar o mesmo progresso no celular e no computador, faça a
+parte 2.
+
+
+PARTE 2: SALVAR NA NUVEM (Firebase, uns 15 minutos)
+
+1. Entre em https://console.firebase.google.com com uma conta Google.
+   Clique em criar projeto, dê o nome carteira-logo-ali e desligue o Google
+   Analytics (não é preciso). O plano é o "Spark", sem custo. Não cadastre cartão.
+
+2. Registre o site: na tela do projeto, clique no ícone </> (Web).
+   Apelido: carteira. Não marque o "Firebase Hosting". Clique em registrar.
+   Vai aparecer um trecho com apiKey, authDomain, projectId e outros.
+
+3. Abra o arquivo js/firebase-config.js (no GitHub: clique nele e depois no
+   lápis). Copie cada valor para dentro das aspas certas e clique em
+   "Commit changes". Esses dados podem ficar públicos: quem protege o progresso
+   são as regras do passo 5.
+
+4. Ligue o login: no menu do Firebase, "Authentication", "Começar", aba
+   "Método de login", "Google", ative, escolha o e-mail de suporte e salve.
+
+5. Crie o banco: "Firestore Database", "Criar banco de dados".
+   Local: southamerica-east1 (São Paulo). Escolha o modo de PRODUÇÃO.
+   Depois abra a aba "Regras", apague o que estiver lá, cole todo o conteúdo do
+   arquivo firestore.rules e clique em "Publicar".
+
+6. Autorize o endereço do site: "Authentication", "Configurações",
+   "Domínios autorizados", "Adicionar domínio":
+   SEU-USUARIO.github.io      (sem https e sem barra)
+
+7. Teste: abra o site, vá em "Minha conta" e clique em "Entrar com Google".
+   Deve aparecer "Tudo salvo".
+
+
+PARTE 3: DEIXAR COMO APLICATIVO NO CELULAR
+
+Android (Chrome): abra o site, menu dos três pontos, "Adicionar à tela inicial".
+iPhone (Safari): botão compartilhar, "Adicionar à Tela de Início".
+Depois da primeira visita, o site abre até sem internet.
+
+
+O QUE VALE SABER
+
+- O endereço é público: quem tiver o link consegue abrir o site. Ele não aparece
+  no Google, porque pedimos aos buscadores para não mostrar. O progresso de cada
+  pessoa só ela vê.
+- No iPhone, o Safari pode apagar o que fica só no aparelho depois de dias sem
+  uso. Entrar com Google evita perder o progresso.
+- Para trocar o nome que aparece no início: data/materias.js, linha window.ALUNO.
+- Datas das próximas provas: data/materias.js, lista PROVAS_FUTURAS.
+- Para mudar algo no site, troque o arquivo no GitHub. Em alguns minutos aparece.
+- As leis mudam. O conteúdo foi conferido em 30/12/2026.
+
+
+SE ALGO DER ERRADO
+
+- Página "404": os arquivos foram enviados dentro de uma pasta. O index.html tem
+  de estar na primeira tela do repositório.
+- "Falta autorizar este endereço no Firebase": refaça o passo 6 da parte 2.
+- "Sem conexão com a nuvem": confira se as regras do passo 5 foram publicadas.
+- A janela do Google não abre: libere pop-ups para o site.
